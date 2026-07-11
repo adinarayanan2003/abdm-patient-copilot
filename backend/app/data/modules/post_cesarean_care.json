@@ -1,0 +1,11 @@
+{
+  "id": "post-cesarean-care",
+  "title": "Post Cesarean Section Recovery",
+  "workflow_id": "post-cesarean-care",
+  "content": "You have had a Cesarean Section (C-section) delivery. Here is important information for your recovery:\n\nWound Care:\n- Keep the incision area clean and dry\n- Watch for signs of infection: redness, swelling, warmth, discharge, increased pain, or fever above 100.4°F\n- Do not apply creams, lotions, or powders to the incision unless prescribed\n\nPain Management:\n- Take prescribed pain medication as directed\n- It is normal to feel sore for 1-2 weeks\n- Use a pillow to support your abdomen when coughing or laughing\n\nActivity:\n- Rest as much as possible for the first 2 weeks\n- Avoid heavy lifting (more than 10 lbs) for 6 weeks\n- No driving for 2 weeks or until you can brake without pain\n- Short, gentle walks are encouraged\n- Avoid strenuous exercise for 6 weeks\n\nWarning Signs - Call your doctor immediately if you experience:\n- Heavy bleeding (soaking a pad in 1 hour)\n- Fever above 100.4°F\n- Severe abdominal pain not relieved by medication\n- Red, swollen, painful leg (possible blood clot)\n- Difficulty breathing or chest pain\n- Signs of wound infection\n\nNutrition:\n- Eat a balanced diet rich in protein, iron, and fiber\n- Drink plenty of water, especially if breastfeeding\n- Continue iron and calcium supplements as prescribed\n\nFollow-up:\n- Schedule your 6-week postpartum check-up\n- Discuss contraception options with your doctor",
+  "variables": ["patient_name", "surgery_date", "medication_names", "doctor_name"],
+  "owner": "Obstetrics Clinical Team",
+  "version": "1.0.0",
+  "approval_status": "approved",
+  "last_reviewed_at": "2026-02-01"
+}

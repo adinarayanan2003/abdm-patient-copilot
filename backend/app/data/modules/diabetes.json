@@ -1,0 +1,11 @@
+{
+  "id": "diabetes-education",
+  "title": "Understanding Type 2 Diabetes",
+  "workflow_id": "diabetes-education",
+  "content": "Type 2 Diabetes is a condition where your body does not use insulin properly. Insulin is a hormone that helps sugar (glucose) enter your cells from your blood. In Type 2 Diabetes, your cells become resistant to insulin, causing sugar to build up in your blood.\n\nKey points for managing Type 2 Diabetes:\n- Take medications as prescribed by your doctor\n- Monitor your blood sugar regularly\n- Eat a balanced diet with controlled portions of carbohydrates\n- Exercise regularly - even a 30-minute walk helps\n- Keep all follow-up appointments\n- Watch for signs of low blood sugar (dizziness, sweating, confusion)\n- Watch for signs of high blood sugar (frequent urination, thirst, fatigue)\n\nHbA1c is your 3-month average blood sugar. Target is usually below 7% for most adults.",
+  "variables": ["patient_name", "hba1c_value", "medication_names", "doctor_name"],
+  "owner": "Clinical Education Team",
+  "version": "1.0.0",
+  "approval_status": "approved",
+  "last_reviewed_at": "2026-01-15"
+}

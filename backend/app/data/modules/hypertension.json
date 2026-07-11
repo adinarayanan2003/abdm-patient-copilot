@@ -1,0 +1,11 @@
+{
+  "id": "hypertension-education",
+  "title": "Understanding Hypertension (High Blood Pressure)",
+  "workflow_id": "hypertension-education",
+  "content": "Blood pressure is the force of your blood pushing against your artery walls. It is measured as two numbers:\n- Systolic (top number): pressure when your heart beats\n- Diastolic (bottom number): pressure when your heart rests between beats\n\nNormal blood pressure is about 120/80 mmHg. Hypertension (high blood pressure) is usually diagnosed when readings are consistently 140/90 or higher.\n\nManaging hypertension:\n- Take your medications exactly as prescribed, even if you feel well\n- Reduce salt (sodium) intake - aim for less than 1 teaspoon per day\n- Maintain a healthy weight\n- Exercise regularly\n- Limit alcohol and avoid tobacco\n- Monitor your blood pressure at home if possible\n- Keep all doctor appointments\n\nUntreated hypertension increases risk of heart attack, stroke, and kidney disease.",
+  "variables": ["patient_name", "bp_reading", "medication_names", "doctor_name"],
+  "owner": "Clinical Education Team",
+  "version": "1.0.0",
+  "approval_status": "approved",
+  "last_reviewed_at": "2026-01-15"
+}

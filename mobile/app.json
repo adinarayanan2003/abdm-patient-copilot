@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ABDM Patient Copilot",
+    "slug": "abdm-patient-copilot",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "abdm-copilot",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.gov.abdm.patient-copilot",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow ABDM Copilot to transcribe your voice messages to text for health queries.",
+        "NSMicrophoneUsageDescription": "Allow ABDM Copilot to access your microphone for voice health queries."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B213A"
+      },
+      "package": "in.gov.abdm.patientcopilot",
+      "permissions": [
+        "RECORD_AUDIO",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://localhost:8000/api"
+    }
+  }
+}
